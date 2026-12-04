@@ -80,6 +80,11 @@ cv:
       - bullet: >
           **2022–2025 — CIFRE doctoral funding**, Foxstream / ANRT, France.
 
+    Research Supervision:
+      - bullet: >
+          Supervised **Wonyeong Yoon** on differential privacy and uncertainty
+          quantification, studying how differential privacy affects uncertainty metrics.
+
     Academic Service:
       - bullet: "**Area Chair:** ICLR 2027, ICML 2027."
       - bullet: >
@@ -94,6 +99,9 @@ cv:
       - bullet: "**Track Chair:** Poster & Encore Track, ADMA 2025, Kyoto, Japan."
 
     Invited Talks and Tutorials:
+      - bullet: >
+          **2026** — Tutorial, BESC 2026.
+          *Beyond Adversarial Examples: Provable Robustness Guarantees for Modern AI Systems*.
       - bullet: >
           **2026** — Invited talk, NDBS 2026, Shanghai, China:
           *Certified Robustness for Graph and Multimodal Models*.
